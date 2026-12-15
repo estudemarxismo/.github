@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://estudemarxismo.com.br">
-    <img src="https://raw.githubusercontent.com/estudemarxismo/site/main/public/og/atlas-dialetico.png" alt="Estude Marxismo — Atlas Dialético" width="720" />
+    <img src="https://raw.githubusercontent.com/estudemarxismo/.github/main/profile/atlas-dialetico.png" alt="Estude Marxismo — Atlas Dialético" width="720" />
   </a>
 </p>
 
